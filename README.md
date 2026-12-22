@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="Banner.png" alt="Motorcycle Parts Sales Analysis banner" width="400">
+</p>
+
 # Analyzing Students' Mental Health
 
 SQL analysis of a 2018 student survey from an international university in Japan, looking at whether length of stay affects the mental health of international students.
