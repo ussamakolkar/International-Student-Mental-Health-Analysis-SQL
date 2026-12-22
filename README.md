@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Banner.png" alt="Motorcycle Parts Sales Analysis banner" width="400">
+  <img src="Banner.png" alt="Motorcycle Parts Sales Analysis banner" width="600">
 </p>
 
 # Analyzing Students' Mental Health
